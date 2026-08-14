@@ -1,0 +1,19 @@
+SKILLORBIT SUBMISSION CHECKLIST
+
+[ ] Source code
+[ ] Project report (DOCX/PDF)
+[ ] PPT presentation
+[ ] GitHub repository
+[ ] Dashboard screenshots
+[ ] Demo video
+[ ] Traffic analysis report(s)
+[ ] Put all files into one Google Drive folder
+[ ] Set Drive access to: Anyone with the link can view
+[ ] Submit the Drive folder link through the provided Google Form
+[ ] Deadline: August 14, 2026
+
+RUN ORDER
+1. pip install -r requirements.txt
+2. python run_simulation.py
+3. streamlit run app.py
+4. Use the dashboard to generate CSV/PDF reports.
